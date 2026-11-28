@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinexplain"
+version = "0.1.0"
+description = "Counterfactual explanations with clinical constraints for multimodal medical ML models"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Fahad Ahmed", email = "fahadusa147@gmail.com" }]
+keywords = ["explainable AI", "XAI", "counterfactual explanations", "clinical decision support", "healthcare", "machine learning", "interpretability"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Healthcare Industry",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.22",
+    "pandas>=1.5",
+    "scikit-learn>=1.2",
+    "scipy>=1.9",
+]
+
+[project.optional-dependencies]
+benchmark = ["dice-ml>=0.11", "shap>=0.42", "lime>=0.2", "tabulate>=0.9"]
+demo = ["gradio>=4"]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/fahad-dev-ui/clinexplain"
+Issues = "https://github.com/fahad-dev-ui/clinexplain/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

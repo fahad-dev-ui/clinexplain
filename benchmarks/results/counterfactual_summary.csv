@@ -1,0 +1,7 @@
+dataset,method,found,validity,proximity,sparsity,in_range,nn_distance,diversity,seconds
+breast,DiCE (genetic),1.0,0.933,50.96,27.822,0.733,23.47,53.582,0.079
+breast,DiCE (random),1.0,1.0,12.811,2.511,0.778,27.524,13.933,0.165
+breast,clinexplain,1.0,1.0,5.471,2.989,0.867,20.524,9.778,0.269
+synthetic,DiCE (genetic),0.967,0.967,7.982,5.73,1.0,2.976,6.111,0.537
+synthetic,DiCE (random),1.0,1.0,5.905,1.978,0.911,5.025,6.25,0.08
+synthetic,clinexplain,1.0,1.0,3.879,2.344,0.967,4.188,6.621,0.086

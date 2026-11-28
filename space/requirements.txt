@@ -1,0 +1,6 @@
+# Before clinexplain is on PyPI, install it straight from your GitHub repo:
+git+https://github.com/fahad-dev-ui/clinexplain.git
+# After you publish to PyPI, you can replace the line above with:
+# clinexplain>=0.1.0
+scikit-learn
+pandas

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "clinexplain: counterfactual explanations with clinical constraints for multimodal medical ML"
+authors:
+  - family-names: "Ahmed"
+    given-names: "Fahad"
+version: 0.1.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/fahad-dev-ui/clinexplain"
+keywords:
+  - explainable AI
+  - counterfactual explanations
+  - clinical decision support

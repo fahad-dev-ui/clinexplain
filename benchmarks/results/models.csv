@@ -1,0 +1,3 @@
+dataset,n,features,test_auc
+synthetic,3000,9,0.718
+breast,569,30,0.992
