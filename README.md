@@ -4,6 +4,8 @@
 
 [![tests](https://github.com/fahad-dev-ui/clinexplain/actions/workflows/tests.yml/badge.svg)](https://github.com/fahad-dev-ui/clinexplain/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/clinexplain.svg)](https://pypi.org/project/clinexplain/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24633157.svg)](https://doi.org/10.5281/zenodo.24633157)
 
 A risk score with no reason behind it is hard for a clinician to trust,
 check or act on. `clinexplain` explains a diagnostic model's prediction the
