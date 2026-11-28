@@ -18,7 +18,7 @@ Option 1: the prediction would change to low risk (probability 0.51) if HbA1c (%
 Option 2: the prediction would change to low risk (probability 0.51) if systolic BP (mmHg) were 131 (currently 157).
 ```
 
-**Live demo:** coming soon on Hugging Face Spaces (synthetic patients)
+**Live demo:** [Hugging Face Space](https://huggingface.co/spaces/fahad-dev-ui/clinexplain) (synthetic patients)
 
 ## Features
 
